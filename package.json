@@ -1,0 +1,17 @@
+{
+    "name": "sillytavern-opencode",
+    "version": "0.1.0",
+    "description": "OpenCode Chat Completions source with stable per-chat session IDs for SillyTavern",
+    "type": "module",
+    "license": "Apache-2.0",
+    "scripts": {
+        "test": "node --test",
+        "check": "node --check index.js && node --check endpoints.js && node --check session.js && node --check request.js"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "devDependencies": {
+        "yaml": "^2.8.3"
+    }
+}

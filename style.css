@@ -1,0 +1,41 @@
+.stopencode-note {
+    margin: 0.5em 0;
+    padding: 0.5em 0.75em;
+    border-left: 3px solid var(--smart-theme-color, #4b9cd3);
+    background: var(--black30a, rgb(0 0 0 / 15%));
+}
+
+.stopencode-settings .inline-drawer-content {
+    gap: 0.65em;
+}
+
+.stopencode-endpoint {
+    font-family: monospace;
+    font-size: 0.85em;
+    opacity: 0.75;
+    overflow-wrap: anywhere;
+}
+
+.stopencode-session-row {
+    display: grid;
+    grid-template-columns: minmax(7em, auto) minmax(0, 1fr);
+    gap: 0.75em;
+    align-items: start;
+}
+
+.stopencode-session-row code {
+    overflow-wrap: anywhere;
+    user-select: all;
+}
+
+.stopencode-actions {
+    flex-wrap: wrap;
+    gap: 0.5em;
+}
+
+@media (max-width: 600px) {
+    .stopencode-session-row {
+        grid-template-columns: 1fr;
+        gap: 0.25em;
+    }
+}
