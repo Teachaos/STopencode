@@ -13,7 +13,7 @@
 - 扩展面板可查看、复制和重新生成当前聊天的 session ID。
 - 保留“附加参数”中的自定义请求体和请求头；自动 session 开启时会替换同名旧 session 头。
 - 仅向受支持的 `https://opencode.ai` 官方地址自动发送 session ID，不向其他主机泄露。
-- 自动设置 `User-Agent: SillyTavern-OpenCode/0.1.0`，可在附加请求头中覆盖。
+- 自动设置 `User-Agent: SillyTavern-OpenCode/0.1.1`，可在附加请求头中覆盖。
 
 ## 安装
 

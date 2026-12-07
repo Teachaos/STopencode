@@ -1,7 +1,7 @@
 import { normalizeOpenCodeBaseUrl } from './endpoints.js';
 import { isValidSessionId, SESSION_HEADER_NAME } from './session.js';
 
-export const OPENCODE_USER_AGENT = 'SillyTavern-OpenCode/0.1.0';
+export const OPENCODE_USER_AGENT = 'SillyTavern-OpenCode/0.1.1';
 
 const UNSAFE_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
 

@@ -1,6 +1,6 @@
 {
     "name": "sillytavern-opencode",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "OpenCode Chat Completions source with stable per-chat session IDs for SillyTavern",
     "type": "module",
     "license": "Apache-2.0",

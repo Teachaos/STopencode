@@ -1,7 +1,7 @@
 import { eventSource, event_types, saveSettingsDebounced } from '../../../../script.js';
 import { extension_settings } from '../../../extensions.js';
 import { chat_completion_sources, oai_settings } from '../../../openai.js';
-import { yaml } from '../../../lib.js';
+import { yaml } from '../../../../lib.js';
 import { normalizeOpenCodeBaseUrl, OPENCODE_ENDPOINTS } from './endpoints.js';
 import { OPENCODE_USER_AGENT, prepareOpenCodeRequest } from './request.js';
 import {
@@ -14,7 +14,7 @@ import {
 const MODULE_NAME = 'STopencode';
 const SOURCE_VALUE = 'opencode';
 const CORE_SOURCE_VALUE = chat_completion_sources.CUSTOM ?? 'custom';
-const VERSION = '0.1.0';
+const VERSION = '0.1.1';
 
 const ENDPOINT_PRESETS = Object.freeze({
     go: OPENCODE_ENDPOINTS.GO,
